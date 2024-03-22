@@ -1,4 +1,6 @@
 Welcome to the AI-planning-playground-croissant wiki!
+
+🥐🥐🥐🥐🥐🥐
 # Intro
 
 This wiki is for:
