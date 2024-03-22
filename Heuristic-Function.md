@@ -14,7 +14,7 @@ Rewrite this in a formula: suppose $h^{\*}(s)$ is a perfect heuristic for a stat
 
 ## Consistent
 
-For a parent state $s$ and a child state $s'$, the heuristic is consistent if $h(s)-h(s') = c(s, s')$
+For a parent state $s$ and a child state $s'$, the heuristic is consistent if $h(s)-h(s') \leq c(s, s')$
 
 # Example Heuristics
 
