@@ -10,7 +10,7 @@
 
 A heuristic is admissible if it never overestimates a path to a goal 
 
-Rewrite this in a formula: suppose $h*(s)$ is a perfect heuristic for a state, then if a heuristic is admissible, $h(s)\leq h^*(s)$
+Rewrite this in a formula: suppose $h^*(s)$ is a perfect heuristic for a state, then if a heuristic is admissible, $h(s)\leq h^*(s)$
 
 ## Consistent
 
