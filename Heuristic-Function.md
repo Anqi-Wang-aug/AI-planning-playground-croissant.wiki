@@ -2,7 +2,7 @@
 
 - The estimation of costs for a state to a goal
 
-- Notation: $h(s)$ where s is a state
+- Notation: $h(s)$ where $s$ is a state
 
 # Properties of Heuristic Function
 
