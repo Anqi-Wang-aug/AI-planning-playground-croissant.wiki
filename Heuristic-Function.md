@@ -21,6 +21,9 @@ For a parent state $s$ and a child state $s'$, the heuristic is consistent if $h
 Count the number of goals met in each state. 
 
 ## Manhattan Distance
-- Definition: $|y_1-y_0|+|x_1-x_0|$
+- Basic formula: $|y_1-y_0|+|x_1-x_0|$
+### If there are more than one goal: 
+- Closest manhattan
+- Furthest manhattan
 
  
