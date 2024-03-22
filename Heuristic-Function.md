@@ -10,6 +10,8 @@
 
 A heuristic is admissible if it never overestimates a path to a goal 
 
+Rewrite this in a formula: suppose $h*(s)$ is a perfect heuristic for a state, then if a heuristic is admissible, $h(s)\leq h^*(s)$
+
 ## Consistent
 
 For a parent state $s$ and a child state $s'$, the heuristic is consistent if $h(s)-h(s') = c(s, s')$
@@ -25,6 +27,6 @@ Count the number of goals met in each state.
 ### If there are more than one goal
 - Closest manhattan: $min(md_1, md_2, ...)$
 - Furthest manhattan: $max(md_1, md_2, ...)$
-- Sum of manhattan distance to all goals: $\sum_{i=1} md_i$ 
+- The sum of Manhattan distances to all goals: $\sum_{i=1} md_i$ 
 
  
