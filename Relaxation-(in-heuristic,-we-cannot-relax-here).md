@@ -9,5 +9,5 @@ Relaxation means, for a greater problem, temporarily ignoring some constraints a
 - Relaxed heuristic: 
   - RelaxHeursitics(A,B) if A and B are adjacent
 
-# Delete in Relaxed Heuristics
+# Deletion in Relaxed Heuristics
 
