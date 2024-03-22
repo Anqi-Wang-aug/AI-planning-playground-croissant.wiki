@@ -29,4 +29,7 @@ Count the number of goals met in each state.
 - Furthest manhattan: $max(md_1, md_2, ...)$
 - The sum of Manhattan distances to all goals: $\sum_{i=1} md_i$ 
 
+# Dominate Relation between Heuristics
+
+Suppose $h_1(s)$ dominates $h_2(s)$, then $h_1(s)\geq h_2(s)$
  
