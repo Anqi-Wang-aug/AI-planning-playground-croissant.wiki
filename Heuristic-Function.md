@@ -24,7 +24,7 @@ Count the number of goals met in each state.
 
 ## Manhattan Distance
 - Basic formula: $md = |y_1-y_0|+|x_1-x_0|$
-### If there are more than one goals...
+### If there are more than one goal...
 - Closest manhattan: $min(md_1, md_2, ...)$
 - Furthest manhattan: $max(md_1, md_2, ...)$
 - The sum of Manhattan distances to all goals: $\sum_{i=1} md_i$ 
