@@ -1,0 +1,24 @@
+# Definition 
+
+- The estimation of costs for a state to a goal
+
+- Notation: $h(s)$ where s is a state
+
+# Admissible
+
+A heuristic is admissible if it never overestimates a path to a goal 
+
+# Consistent
+
+For a parent state $s$ and a child state $s'$, the heuristic is consistent if $h(s)-h(s') = c(s, s')$
+
+# Example Heuristics
+
+## Goal-Counting Heuristics 
+
+Count the number of goals met in each state. 
+
+## Manhattan Distance
+- Definition: $|y_1-y_0|+|x_1-x_0|$
+
+ 
