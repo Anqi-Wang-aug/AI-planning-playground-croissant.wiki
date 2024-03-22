@@ -4,11 +4,13 @@
 
 - Notation: $h(s)$ where s is a state
 
-# Admissible
+# Properties of Heuristic Function
+
+## Admissible
 
 A heuristic is admissible if it never overestimates a path to a goal 
 
-# Consistent
+## Consistent
 
 For a parent state $s$ and a child state $s'$, the heuristic is consistent if $h(s)-h(s') = c(s, s')$
 
