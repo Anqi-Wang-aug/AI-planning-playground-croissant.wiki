@@ -25,6 +25,6 @@ Count the number of goals met in each state.
 ### If there are more than one goal
 - Closest manhattan: $min(md_1, md_2, ...)$
 - Furthest manhattan: $max(md_1, md_2, ...)$
-- Sum of manhattan distance to all goals: $\sum_{i=1}^n md_i$ where $n$ is the number of goals
+- Sum of manhattan distance to all goals: ${\sum_{i=1}}^n md_i$ where $n$ is the number of goals
 
  
